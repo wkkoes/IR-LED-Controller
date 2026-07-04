@@ -1,0 +1,13 @@
+# Pliki kopii zapasowych KiCada
+*-backups/
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+*.kicad_prl
+
+# Pliki tymczasowe i logi automatyczne
+*.tmp
+*.bak
+*.rpt
+fp-info-cache
